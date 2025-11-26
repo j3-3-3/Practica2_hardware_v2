@@ -1,0 +1,52 @@
+set $count=0
+while ($pc != )
+stepi
+set $count=1+$count
+end
+
+print $count
+
+PC---->
+
+C-C: 0x0c000c14
+C-ARM: 0x0c000c24
+ARM-C: 0x0c000c34
+ARM-ARM: 0x0c000c44
+ALL: 0x0c000c54
+final:0x0c000d00
+
+INSTRUCCIONES: 
+00:
+	C-C: 45988
+	C-ARM: 23488
+	ARM-C: 45988
+	ARM_ARM: 20561
+	ALL: 34115
+
+01: 
+	C-C: 45988
+	C-ARM: 23488
+	ARM-C: 45988
+	ARM_ARM: 20561
+	ALL: 34115
+02:
+	C-C: 45988
+	C-ARM: 23488
+	ARM-C: 45988
+	ARM_ARM: 20561
+	ALL: 34115
+
+03:	C-C: 45988
+	C-ARM: 23488
+	ARM-C: 45988
+	ARM_ARM: 20561
+	ALL: 34115 
+	
+0S: 
+	C-C: 45988
+	C-ARM: 23488
+	ARM-C: 45988
+	ARM_ARM: 20561
+	ALL: 34115 
+	
+
